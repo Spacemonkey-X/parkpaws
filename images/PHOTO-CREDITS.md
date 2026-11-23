@@ -416,6 +416,13 @@ Added 2026-11-07 (America/Los_Angeles). All 15 cards use puppy fallbacks copied 
 |---|---|---|---|---|---|---|---|
 | Gateway Park Dog Park | `gateway.jpg` | puppy-fallback | [link](https://www.pexels.com/photo/cute-beagle-puppy-on-grassy-meadow-4203281/) | Pexels License (free to use) | Pexels contributor |  | Playful puppy stand-in (pool file images/puppies/puppy-30.jpg, reused); no freely licensed photo of this park found. |
 
+### Maricopa, AZ (`images/maricopa/`)
+
+| Park | File | Type | Source | License | Author | Date | Notes |
+|---|---|---|---|---|---|---|---|
+| The Bark at Copper Sky | `copper-sky.jpg` | puppy-fallback | [link](https://www.pexels.com/photo/a-beagle-on-green-grass-field-8306128/) | Pexels License (free to use) | Pexels contributor |  | Playful puppy stand-in (pool file images/puppies/puppy-31.jpg, reused); no freely licensed photo of this park found. |
+| Canine Crossing at Pacana Park | `pacana.jpg` | puppy-fallback | [link](https://www.pexels.com/photo/white-and-gray-puppy-on-grass-3478876/) | Pexels License (free to use) | Pexels contributor |  | Playful puppy stand-in (pool file images/puppies/puppy-32.jpg, reused); no freely licensed photo of this park found. |
+
 ## Puppy fallback pool (`images/puppies/`)
 
 | File | Source | License | Photographer |
